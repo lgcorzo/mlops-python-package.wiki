@@ -54,4 +54,4 @@ A mathematical strategy abstraction (`utils/splitters.py`) partitioning datasets
 
 ---
 
-> *Related: [Master Index](index.md) · [Strategic Design](architecture/strategic_design.md)*
+> *Related: [Master Index](index) · [Strategic Design](strategic_design)*
